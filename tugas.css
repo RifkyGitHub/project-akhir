@@ -1,0 +1,289 @@
+/* ==== Import Google Font (Custom) ==== */
+@import url('https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;800&display=swap');
+
+/* ==== Body & Background ==== */
+body {
+    font-family: 'Oxanium', sans-serif;
+    background-color: #121212;
+    margin: 0;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* ==== Container ==== */
+.container {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 8px #f7d41e88;
+    width: 100%;
+    max-width: 800px;
+    border: 1.5px solid #f7d41e;
+    animation: fadeInUp 0.6s ease-in-out;
+}
+
+/* ==== Heading ==== */
+h2 {
+    text-align: center;
+    color: #f7d41e;
+    margin-bottom: 25px;
+    text-shadow: 0 0 4px #f7d41e88;
+    font-weight: 800;
+    letter-spacing: 1px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* ==== Form Area ==== */
+.form-input {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.form-input input {
+    padding: 12px;
+    flex: 1 1 180px;
+    border: 1.5px solid #f7d41eaa;
+    border-radius: 8px;
+    background-color: #121212;
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.form-input input::placeholder {
+    color: #f7d41e88;
+}
+
+.form-input input:focus {
+    outline: none;
+    border-color: #ffea00;
+    box-shadow: 0 0 6px #f7d41e99;
+    background-color: #1a1a1a;
+}
+
+/* ==== Buttons ==== */
+button {
+    padding: 12px 20px;
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #121212;
+    transform: scale(1);
+}
+
+/* Hover Scale-Up */
+button:hover {
+    transform: scale(1.05);
+}
+
+/* Tombol Tambah dan Simpan (kuning) */
+#add-btn, #save-btn {
+    background-color: #f7d41e;
+    box-shadow: 0 0 6px #f7d41e66;
+}
+
+#add-btn:hover, #save-btn:hover {
+    background-color: #ffea00;
+    box-shadow: 0 0 10px #f7d41e99;
+}
+
+/* Tombol Batal */
+.cancel-btn {
+    background-color: transparent;
+    border: 2px solid #f7d41e;
+    color: #f7d41e;
+    box-shadow: 0 0 4px #f7d41e66;
+}
+
+.cancel-btn:hover {
+    background-color: #f7d41e;
+    color: #121212;
+    box-shadow: 0 0 10px #f7d41e99;
+}
+
+/* ==== Table Styling ==== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 8px #f7d41e55;
+    animation: fadeIn 1s ease-in-out;
+}
+
+th, td {
+    border: none;
+    padding: 14px 20px;
+    text-align: left;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+th {
+    background-color: #f7d41e;
+    color: #121212;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    box-shadow: inset 0 -2px 4px #c2b200;
+}
+
+tr:nth-child(even) {
+    background-color: #292929;
+}
+
+tr:hover {
+    background-color: #333333;
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* ==== Action Buttons ==== */
+.action-btn {
+    padding: 7px 14px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 13px;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    margin-right: 8px;
+    transform: scale(1);
+}
+
+/* Edit tombol */
+.edit-btn {
+    background-color: #f7d41e;
+    color: #121212;
+    box-shadow: 0 0 4px #f7d41e66;
+}
+
+.edit-btn:hover {
+    background-color: #ffea00;
+    box-shadow: 0 0 10px #ffea00aa;
+    transform: scale(1.05);
+}
+
+/* Hapus tombol */
+.delete-btn {
+    background-color: #121212;
+    border: 2px solid #f7d41e;
+    color: #f7d41e;
+    box-shadow: 0 0 5px #f7d41e55;
+}
+
+.delete-btn:hover {
+    background-color: #f7d41e;
+    color: #121212;
+    box-shadow: 0 0 10px #f7d41eaa;
+    transform: scale(1.05);
+}
+
+/* ==== Animations ==== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==== Responsive ==== */
+@media (max-width: 600px) {
+    .form-input {
+        flex-direction: column;
+    }
+
+    .form-input input,
+    .form-input button {
+        width: 100%;
+    }
+
+    table, th, td {
+        font-size: 13px;
+    }
+}
+
+
+/* ==== Fade In Animasi untuk Container ==== */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.container {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* ==== Slide In Tabel ==== */
+table {
+    animation: slideIn 1s ease-out forwards;
+    opacity: 0;
+}
+
+@keyframes slideIn {
+    0% {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* ==== Loader ONIC Style ==== */
+.loader-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.loader {
+    border: 8px solid #1a1a1a;
+    border-top: 8px solid #FFD700;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite;
+}
+
+/* ==== Spin Animation ==== */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* ==== Loader Text (Optional) ==== */
+.loader-text {
+    color: #FFD700;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 16px;
+    text-align: center;
+}
+
+
